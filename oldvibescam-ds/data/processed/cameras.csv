@@ -1,0 +1,8 @@
+camera_id,model,brand,tipe,megapixel,jenis_sensor,ukuran_sensor,video_res,video_max_p,berat_g,zoom_optik_x,layar_flip_selfie,wifi,cetak_instan,harga_6jam,harga_sewa_harian,tarif_6jam_dipakai,stok_unit,tag_kegunaan,spek_terverifikasi,sumber_spek
+CAM-01,Canon M10,Canon,mirrorless,18.0,CMOS,APS-C,1080p,1080,301,3.0,True,True,False,50000.0,90000,50000.0,2,wisuda|konten|potret|acara_sekolah,True,https://global.canon/en/c-museum/product/dslr835.html
+CAM-02,Fujifilm X-A3,Fujifilm,mirrorless,24.2,CMOS,APS-C,1080p,1080,339,3.1,True,True,False,50000.0,90000,50000.0,1,wisuda|konten|potret|travel,True,https://fujifilm-x.com/global/products/cameras/x-a3/
+CAM-03,Canon IXUS 125 HS,Canon,digicam,16.1,CMOS,1/2.3 inci,1080p,1080,135,5.0,False,False,False,,45000,45000.0,1,acara_sekolah|nongkrong|travel|estetik_vintage,True,https://th.canon/th/support/6200124300
+CAM-04,Canon IXUS 230 HS,Canon,digicam,12.1,CMOS,1/2.3 inci,1080p,1080,140,8.0,False,False,False,,45000,45000.0,1,acara_sekolah|konser|travel|wisuda|estetik_vintage,True,https://id.canon/id/support/6200113900
+CAM-05,Sony Cyber-shot DSC-W810,Sony,digicam,20.1,CCD,1/2.3 inci,720p,720,111,6.0,False,False,False,,40000,40000.0,1,nongkrong|estetik_vintage|acara_sekolah,True,https://www.bhphotovideo.com/c/product/1073681-REG/sony_sony_cyber_shot_dsc_w810_digital.html
+CAM-06,Instax Mini Evo,Fujifilm,instan,4.9,CMOS,1/5 inci,tidak_ada,0,285,1.0,False,True,True,,50000,50000.0,1,pesta|nongkrong|kenang_kenangan|wisuda,True,https://www.fujifilm.com/sg/en/consumer/instax/cameras/minievo/specifications
+CAM-07,Nikon Coolpix,Nikon,digicam,16.0,CCD,1/2.3 inci,720p,720,130,5.0,False,False,False,,45000,45000.0,1,nongkrong|estetik_vintage|acara_sekolah,False,nilai tipikal Coolpix compact — model persis belum diketahui

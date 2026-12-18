@@ -1,0 +1,8 @@
+camera_id,model,tipe,stok_unit,jumlah_sewa,pendapatan,sewa_per_unit,pendapatan_per_unit,utilisasi,porsi_pendapatan
+CAM-01,Canon M10,mirrorless,2,116,9700000.0,58.0,4850000.0,0.1111,0.4379
+CAM-04,Canon IXUS 230 HS,digicam,1,79,4320000.0,79.0,4320000.0,0.1641,0.195
+CAM-03,Canon IXUS 125 HS,digicam,1,70,4185000.0,70.0,4185000.0,0.159,0.1889
+CAM-05,Sony Cyber-shot DSC-W810,digicam,1,23,1480000.0,23.0,1480000.0,0.0632,0.0668
+CAM-02,Fujifilm X-A3,mirrorless,1,10,1100000.0,10.0,1100000.0,0.0239,0.0497
+CAM-07,Nikon Coolpix,digicam,1,9,765000.0,9.0,765000.0,0.0291,0.0345
+CAM-06,Instax Mini Evo,instan,1,9,600000.0,9.0,600000.0,0.0205,0.0271

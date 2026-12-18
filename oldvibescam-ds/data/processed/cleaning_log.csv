@@ -1,0 +1,40 @@
+row_excel,langkah,keterangan
+2,tanggal,tahun 2023 → 2025
+10,tanggal,bulan diduga salah ketik: 2025-05-03 → 2025-06-03
+21,tanggal,tahun 25 → 2025
+22,buang_baris_kosong,baris kosong
+23,buang_baris_kosong,baris kosong
+32,durasi,'9' tanpa satuan → diasumsikan 9 hari
+41,tanggal,tanggal sewa 2025-07-24 sebelum tanggal isi 2025-08-01 → ditandai diragukan
+48,duplikat,HP + unit + tanggal sama dengan jawaban yang lebih baru → dibuang
+74,tanggal,tanggal sewa 2025-10-14 sebelum tanggal isi 2025-10-24 → ditandai diragukan
+84,tanggal,tahun 25 → 2025
+99,unit,'NIKON' diasumsikan Nikon Coolpix
+108,durasi,durasi kosong → tidak bisa dihitung
+115,durasi,'setengah hari' → paket 6 jam
+122,duplikat,HP + unit + tanggal sama dengan jawaban yang lebih baru → dibuang
+142,duplikat,HP + unit + tanggal sama dengan jawaban yang lebih baru → dibuang
+159,duplikat,HP + unit + tanggal sama dengan jawaban yang lebih baru → dibuang
+183,duplikat,HP + unit + tanggal sama dengan jawaban yang lebih baru → dibuang
+223,duplikat,HP + unit + tanggal sama dengan jawaban yang lebih baru → dibuang
+265,durasi,'19.30-23.00' (< 6 jam) → paket 6 jam
+268,tanggal,tanggal sewa kosong
+295,duplikat,"timestamp & HP identik (salinan manual hari ke-2) → dibuang, tanggal paling awal disimpan"
+324,duplikat,"timestamp & HP identik (salinan manual hari ke-2) → dibuang, tanggal paling awal disimpan"
+325,duplikat,"timestamp & HP identik (salinan manual hari ke-2) → dibuang, tanggal paling awal disimpan"
+326,buang_baris_kosong,baris kosong
+327,buang_baris_kosong,baris kosong
+328,buang_baris_kosong,baris kosong
+329,buang_baris_kosong,baris kosong
+330,buang_baris_kosong,baris kosong
+331,buang_baris_kosong,baris kosong
+332,buang_baris_kosong,baris kosong
+333,buang_baris_kosong,baris kosong
+334,buang_baris_kosong,baris kosong
+335,buang_baris_kosong,baris kosong
+336,buang_baris_kosong,baris kosong
+337,buang_baris_kosong,baris kosong
+338,buang_baris_kosong,baris kosong
+339,buang_baris_kosong,baris kosong
+340,buang_baris_kosong,baris kosong
+341,buang_baris_kosong,baris tanpa data booking (hanya teks '13-14 M10 full')

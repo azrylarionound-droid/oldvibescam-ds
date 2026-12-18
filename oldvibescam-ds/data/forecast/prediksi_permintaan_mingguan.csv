@@ -1,0 +1,13 @@
+minggu_mulai,tipe,model,prediksi_unit,batas_bawah,batas_atas,stok_unit,rata_hari_per_sewa,perkiraan_utilisasi,risiko_stok
+2026-11-16,mirrorless,ma4,10.0,9.05,15.0,3,1.14,0.54,sedang
+2026-11-16,digicam,ma4,3.0,0.0,5.0,4,1.34,0.14,rendah
+2026-11-16,instan,ma4,0.0,0.0,0.3,1,1.33,0.0,rendah
+2026-11-23,mirrorless,ma4,10.5,9.55,15.5,3,1.14,0.57,sedang
+2026-11-23,digicam,ma4,3.5,0.28,5.5,4,1.34,0.17,rendah
+2026-11-23,instan,ma4,0.0,0.0,0.3,1,1.33,0.0,rendah
+2026-11-30,mirrorless,ma4,10.62,9.68,15.62,3,1.14,0.58,sedang
+2026-11-30,digicam,ma4,3.38,0.15,5.38,4,1.34,0.16,rendah
+2026-11-30,instan,ma4,0.0,0.0,0.3,1,1.33,0.0,rendah
+2026-12-07,mirrorless,ma4,11.28,10.33,16.28,3,1.14,0.61,sedang
+2026-12-07,digicam,ma4,3.47,0.24,5.47,4,1.34,0.17,rendah
+2026-12-07,instan,ma4,0.0,0.0,0.3,1,1.33,0.0,rendah
